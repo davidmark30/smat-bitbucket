@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smatins.bitbucket.io/sitemap.xml
